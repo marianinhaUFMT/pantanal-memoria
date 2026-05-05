@@ -21,7 +21,7 @@ O projeto é totalmente client-side, sem necessidade de servidor ou instalação
 4. Clique em Start para iniciar o jogo
 
 ### Ou acesse a versão online:
-[https://marianinha.github.io/pantanal-memoria/](https://marianinha.github.io/pantanal-memoria/)
+[https://marianinhaufmt.github.io/pantanal-memoria/](https://marianinhaufmt.github.io/pantanal-memoria/)
 
 ## 🎮 Como jogar
  
