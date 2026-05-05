@@ -7,9 +7,11 @@
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
+
+    <!-- TELA DE INTRO -->
     <header id="intro">
         <h1 class="titulo">Sons do<br><span>Pantanal</span></h1>
-        <p class="subtitulo">Jogo da memória sonora - associe o animal ao seu som e descubra curiosidades da maior planície alagável do mundo: o Pantanal</p>
+        <p class="subtitulo">Jogo da memória sonora — associe o animal ao seu som e descubra curiosidades da maior planície alagável do mundo: o Pantanal</p>
     </header>
 
     <section id="grid-cards">
@@ -17,29 +19,26 @@
             <h3>Ouça o som</h3>
             <p>Vire uma carta sonora e escute o chamado do animal</p>
         </div>
-
         <div class="card">
             <h3>Encontre o par</h3>
             <p>Vire a carta com o animal correspondente ao som</p>
         </div>
-
         <div class="card">
             <h3>Aprenda</h3>
             <p>Cada acerto revela uma curiosidade sobre a fauna</p>
         </div>
-
         <div class="card">
             <h3>Pontue</h3>
             <p>Complete mais rápido para ganhar mais pontos</p>
         </div>
-
         <div id="button">
             <button class="btn">Start</button>
         </div>
     </section>
 
+    <!-- TELA DO JOGO -->
     <section id="game">
-        <header id="intro">
+        <header>
             <h1 class="titulo">Sons do<br><span>Pantanal</span></h1>
         </header>
 
@@ -61,38 +60,38 @@
                 <p class="hud-value" id="timer-value">0:00</p>
             </div>
         </div>
+
+        <div class="level-selector">
+            <button class="level-btn active" id="btn-facil">🌱 Fácil (4 pares)</button>
+            <button class="level-btn" id="btn-medio">🌿 Médio (6 pares)</button>
+            <button class="level-btn" id="btn-dificil">🌳 Difícil (9 pares)</button>
+        </div>
+
+        <div id="curiosity-box">
+            <div class="curiosity-header">✨ Curiosidade</div>
+            <div class="curiosity-animal" id="curiosity-animal"></div>
+            <div class="curiosity-text" id="curiosity-text"></div>
+        </div>
+
+        <div id="grid"></div>
+
+        <div class="actions">
+            <button class="btn-secondary">Reiniciar</button>
+            <button class="btn-secondary">Menu</button>
+        </div>
+
+        <div id="overlay-bg"></div>
+        <div id="feedback">
+            <h2 id="feedback-title">Parabéns!</h2>
+            <p id="feedback-msg"></p>
+            <div id="feedback-score"></div>
+            <div class="feedback-actions">
+                <button class="btn">Jogar novamente</button>
+                <button class="btn-secondary">Ver resultado</button>
+            </div>
+        </div>
     </section>
 
-    <div class="level-selector">
-        <button class="level-btn" id="btn-facil">Fácil (4 pares)</button>
-        <button class="level-btn" id="btn-medio">Médio (6 pares)</button>
-        <button class="level-btn" id="btn-dificil">Difícil (9 pares)</button>
-    </div>
-
-    <div id="curiosity-box">
-        <div class="curiosity-header">Curiosidades</div>
-        <div class="curiosity-animal" id="curiosity-animal"></div>
-        <div class="curiosity-text" id="curiosity-text"></div>
-    </div>
-
-    <div id="grid"></div>
-
-    <div class="actions">
-        <button class="btn-secondary">Reiniciar</button>
-        <button class="btn-secondary">Menu</button>
-    </div>
-    
-    <div id="overlay-bg"></div>
-    <div id="feedback">
-        <h2 id="feedback-title">Parabéns!</h2>
-        <p id="feedback-msg"></p>
-        <div id="feedback-score"></div>
-        <div>
-            <button class="btn">Jogar novamente</button>
-            <button>Ver resultados</button>
-        </div>
-    </div>
-
+    <script src="./script.js"></script>
 </body>
-<script src="./script.js"></script>
 </html>
