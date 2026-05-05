@@ -62,8 +62,6 @@ pantanal-memoria
 | **HTMLAudioElement**  | Fallback para reprodução de áudio                                    |
 | **Google Fonts**      | Tipografia (Fraunces + DM Sans)                                      |
 
----
-
 ## 🎯 Decisões técnicas
 
 ### 📁 Arquitetura modular (HTML + CSS + JS)
